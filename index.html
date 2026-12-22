@@ -762,6 +762,10 @@ h2,.core-title{color:#344054!important}
 
 <style id="scrapbook-cover-style">
 /* Editorial scrapbook cover. All rules are scoped to the cover only. */
+.mode-internship #core-capabilities,
+.mode-campus #core-capabilities{display:none!important}
+.mode-internship .scrapbook-cover,
+.mode-campus .scrapbook-cover{display:none!important}
 .scrapbook-cover{
   --cover-butter:#EEDFB4;
   --cover-cream:#FBF7EC;
@@ -811,16 +815,7 @@ h2,.core-title{color:#344054!important}
   opacity:.72!important;
 }
 .scrapbook-cover .clay-two{
-  width:62px!important;
-  height:62px!important;
-  left:49.3%!important;
-  top:66%!important;
-  background:radial-gradient(circle at 30% 24%,#fff5ef 0%,#edb8a9 28%,#d98670 68%,#a45f51 100%)!important;
-  box-shadow:
-    inset -10px -12px 16px rgba(128,32,18,.28),
-    inset 7px 8px 12px rgba(255,255,255,.58),
-    12px 16px 24px rgba(126,55,37,.27)!important;
-  opacity:.78!important;
+  display:none!important;
 }
 .scrapbook-cover .clay-three{
   width:42px!important;
@@ -1189,63 +1184,68 @@ h2,.core-title{color:#344054!important}
 .scrapbook-cover .cover-menu-card{
   position:absolute!important;
   z-index:12!important;
-  left:46px!important;
-  right:42px!important;
-  bottom:36px!important;
+  left:55%!important;
+  right:auto!important;
+  bottom:112px!important;
+  width:min(820px,calc(100% - 64px))!important;
   padding:0!important;
   border:0!important;
   border-radius:0!important;
   background:transparent!important;
   color:var(--cover-navy)!important;
   box-shadow:none!important;
-  transform:none!important;
+  transform:translateX(-50%)!important;
   backdrop-filter:none!important;
 }
 .scrapbook-cover .cover-index-kicker{
   display:flex!important;
   align-items:center!important;
-  justify-content:space-between!important;
-  margin:0 2px 9px!important;
+  justify-content:center!important;
+  gap:16px!important;
+  margin:0 0 14px!important;
   color:var(--cover-navy)!important;
-  font-size:8.5px!important;
-  letter-spacing:.16em!important;
+  font-size:10.5px!important;
+  letter-spacing:.12em!important;
   font-weight:900!important;
 }
 .scrapbook-cover .cover-index-kicker i{font-style:normal!important;opacity:.52!important;letter-spacing:.12em!important}
 .scrapbook-cover .portal-menu{
   display:grid!important;
   grid-template-columns:1fr 1fr!important;
-  gap:10px!important;
+  gap:28px!important;
   margin:0!important;
 }
 .scrapbook-cover .portal-block{
   min-width:0!important;
-  padding:13px 15px 12px!important;
-  border:1px solid rgba(46,58,87,.34)!important;
-  border-radius:10px!important;
-  box-shadow:0 2px 0 rgba(46,58,87,.10)!important;
+  min-height:154px!important;
+  padding:26px 30px 24px!important;
+  border:1.2px solid rgba(46,58,87,.30)!important;
+  border-radius:15px!important;
+  background:rgba(255,253,248,.78)!important;
+  box-shadow:0 10px 24px rgba(46,58,87,.10)!important;
   transform:none!important;
   transition:transform .18s ease,box-shadow .18s ease!important;
 }
 .scrapbook-cover .portal-block:hover{
-  transform:translateY(-1px)!important;
-  box-shadow:0 6px 14px rgba(46,58,87,.14)!important;
+  transform:translateY(-2px)!important;
+  border-color:rgba(46,58,87,.48)!important;
+  box-shadow:0 15px 30px rgba(46,58,87,.15)!important;
 }
-.scrapbook-cover .portal-block.internship{background:rgba(216,211,172,.52)!important;color:var(--cover-navy)!important}
-.scrapbook-cover .portal-block.campus{background:rgba(255,255,255,.66)!important;color:var(--cover-navy)!important}
+.scrapbook-cover .portal-block.internship{background:rgba(245,243,235,.90)!important;color:var(--cover-navy)!important}
+.scrapbook-cover .portal-block.campus{background:rgba(255,253,248,.86)!important;color:var(--cover-navy)!important}
 .scrapbook-cover .portal-block small{
   display:block!important;
-  margin-bottom:3px!important;
+  margin-bottom:8px!important;
   color:var(--cover-navy)!important;
   opacity:.57!important;
-  font-size:7.5px!important;
+  font-size:9.5px!important;
   letter-spacing:.14em!important;
 }
 .scrapbook-cover .portal-block strong{
   display:block!important;
   margin:0!important;
   color:var(--cover-navy)!important;
-  font-size:20px!important;
+  font-size:34px!important;
   line-height:1.18!important;
   letter-spacing:-.02em!important;
   font-weight:900!important;
@@ -1255,9 +1255,9 @@ h2,.core-title{color:#344054!important}
 }
 .scrapbook-cover .portal-block em{
   display:block!important;
-  margin-top:7px!important;
+  margin-top:15px!important;
   color:var(--cover-navy)!important;
-  font-size:9.5px!important;
+  font-size:12.5px!important;
   font-style:normal!important;
   font-weight:900!important;
 }
@@ -1267,7 +1267,7 @@ h2,.core-title{color:#344054!important}
   .scrapbook-cover .cover-copy{min-height:690px!important;padding:60px 7vw 48px!important}
   .scrapbook-cover .cover-panel{min-height:810px!important;clip-path:none!important;filter:none!important}
   .scrapbook-cover .portrait-stack{right:7vw!important}
-  .scrapbook-cover .cover-menu-card{left:7vw!important;right:7vw!important}
+  .scrapbook-cover .cover-menu-card{left:50%!important;right:auto!important;width:min(760px,calc(100% - 72px))!important;bottom:48px!important}
   .scrapbook-cover .cover-doodle-arrow{right:-36px!important}
 }
 @media(max-width:640px){
@@ -1280,11 +1280,12 @@ h2,.core-title{color:#344054!important}
   .scrapbook-cover .cover-desc{font-size:13px!important}
   .scrapbook-cover .cover-manifesto{align-items:flex-start!important;flex-direction:column!important;gap:7px!important}
   .scrapbook-cover .cover-doodle-arrow{display:none!important}
-  .scrapbook-cover .cover-panel{min-height:790px!important}
+  .scrapbook-cover .cover-panel{min-height:900px!important}
   .scrapbook-cover .portrait-stack{right:50%!important;width:86%!important;transform:translateX(50%) rotate(-.6deg)!important;top:35px!important}
-  .scrapbook-cover .cover-menu-card{left:18px!important;right:18px!important;bottom:20px!important}
-  .scrapbook-cover .portal-block{padding:13px 12px!important}
-  .scrapbook-cover .portal-block strong{font-size:20px!important}
+  .scrapbook-cover .cover-menu-card{left:50%!important;right:auto!important;width:calc(100% - 36px)!important;bottom:24px!important}
+  .scrapbook-cover .portal-menu{grid-template-columns:1fr!important;gap:12px!important}
+  .scrapbook-cover .portal-block{min-height:108px!important;padding:18px 20px!important}
+  .scrapbook-cover .portal-block strong{font-size:28px!important}
   .scrapbook-cover .portal-block p{font-size:10px!important}
 }
 </style>
@@ -1424,14 +1425,14 @@ h2,.core-title{color:#344054!important}
       </svg>
     </div>
 
-    <div class="cover-menu-card">
-      <div class="cover-index-kicker"><span>SELECT A SECTION</span><i>01 — 02</i></div>
-      <div class="portal-menu">
-        <a class="portal-block internship" href="#internship-view" data-portal-link="internship"><small>EXPERIENCE</small><strong>实习经历</strong><p>展会策划 · ESG 报告 · PPT 设计 · 公司宣传单 · 公司公众号</p><em>进入实习作品 →</em></a>
-        <a class="portal-block campus" href="#campus-view" data-portal-link="campus"><small>CAMPUS</small><strong>校园经历</strong><p>公众号运营 · 活动策划 · 海报设计</p><em>进入校园作品 →</em></a>
-      </div>
-    </div>
   </aside>
+  <div class="cover-menu-card">
+    <div class="cover-index-kicker"><span>选择作品方向</span><i>01 — 02</i></div>
+    <div class="portal-menu">
+      <a class="portal-block internship" href="#internship-view" data-portal-link="internship"><small>EXPERIENCE</small><strong>实习经历</strong><p>展会策划 · ESG 报告 · PPT 设计 · 公司宣传单 · 公司公众号</p><em>进入实习作品 →</em></a>
+      <a class="portal-block campus" href="#campus-view" data-portal-link="campus"><small>CAMPUS</small><strong>校园经历</strong><p>公众号运营 · 活动策划 · 海报设计</p><em>进入校园作品 →</em></a>
+    </div>
+  </div>
 </section>
 
 <section id="core-capabilities" class="section-white">
@@ -1760,6 +1761,7 @@ lightbox.addEventListener('click',e=>{if(e.target===lightbox)closeLightbox()});
 document.addEventListener('keydown',e=>{if(e.key==='Escape')closeLightbox()});
 
 function setPortal(mode){
+  if(mode==='home')mode='landing';
   document.body.classList.remove('mode-landing','mode-internship','mode-campus');
   document.body.classList.add(`mode-${mode}`);
   document.querySelectorAll('.portal-view').forEach(view=>view.classList.toggle('active',view.dataset.portalView===mode));
